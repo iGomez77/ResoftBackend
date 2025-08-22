@@ -1,0 +1,4 @@
+com\resoft\conexion\resoftbackend\resources\JakartaEE10Resource.class
+login\LoginSV.class
+productos\productoSV.class
+com\resoft\conexion\resoftbackend\JakartaRestConfiguration.class
